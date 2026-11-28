@@ -50,7 +50,7 @@ Publications
 
 <body>
   <div class="container">
-    <img src="../files/Medusa3D_teaser.PNG" alt="teaser" class="image">
+    <img src="../files/IJHCS.PNG" alt="teaser" class="image">
     <div class="content">
       <p class="info">
         <span style="color: #000000; font-size: 0.983rem; font-weight: 500;">Exploring Diminishing Returns for Multimodal Dynamic Event Expression in Mixed Reality</span><br>
