@@ -71,7 +71,6 @@ Publications
   year      = {2027},
   publisher = {Elsevier},
   doi       = {10.1016/j.ijhcs.2026.103967}
-}
 }</pre>
     <a class="button" onclick="copyBibtex('bibtex-entry-medusa3d')">Copy</a>
   </div>
