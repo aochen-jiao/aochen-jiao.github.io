@@ -55,23 +55,23 @@ Publications
       <p class="info">
         <span style="color: #000000; font-size: 0.983rem; font-weight: 500;">Exploring Diminishing Returns for Multimodal Dynamic Event Expression in Mixed Reality</span><br>
         <span style="font-size: 0.983rem;"><span style="text-decoration: underline; color: #000000;">Aochen Jiao</span>, Yuxuan Li, Youpeng Zhang, Hsin-Yi Wang, Jiaxuan Wang, Weitao Xu, Eduardo Velloso, Nuwan Janaka, and Shengdong Zhao <span class="nowrap" style="font-size: 0.9rem"></span></span><br>
-        <span style="font-size: 0.98rem;">International Journal of Human-Computer Studies</span> <span class="nowrap" style="font-size: 0.9rem;">[<a style="text-decoration: none; font-weight: 500;" href="../files/Medusa3D.pdf">PDF</a>] [<a style="text-decoration: none; font-weight: 500;" href="[https://doi.org/10.1145/3676515](https://doi.org/10.1016/j.ijhcs.2026.103967)">DOI</a>] [<a style="text-decoration: none; font-weight: 500;" href="../files/Medusa3D_Slides.pdf">Slides</a>] [<a style="text-decoration: none; cursor: pointer; font-weight: 500;" onclick="showBibtex('bibtex-container-medusa3d')">Cite</a>]</span>
+        <span style="font-size: 0.98rem;">International Journal of Human-Computer Studies</span> <span class="nowrap" style="font-size: 0.9rem;">[<a style="text-decoration: none; font-weight: 500;" href="../files/Medusa3D.pdf">PDF</a>] [<a style="text-decoration: none; font-weight: 500;" href="https://doi.org/10.1016/j.ijhcs.2026.103967">DOI</a>] [<a style="text-decoration: none; cursor: pointer; font-weight: 500;" onclick="showBibtex('bibtex-container-medusa3d')">Cite</a>]</span>
       </p>
     </div>
   </div>
   
   <div id="bibtex-container-medusa3d" style="display:none; margin-top: 0;">
     <pre id="bibtex-entry-medusa3d" class="inline-code" style="overflow-x: auto;">
-@article{jiao2024medusa3d,
-  title={Medusa3D: The Watchful Eye Freezing Illegitimate Users in Virtual Reality Interactions},
-  author={Jiao, Aochen and Duan, Di and Xu, Weitao},
-  journal={Proceedings of the ACM on Human-Computer Interaction},
-  volume={8},
-  number={MHCI},
-  pages={1--21},
-  year={2024},
-  doi={10.1145/3676515},
-  publisher={ACM New York, NY, USA}
+@article{jiao2027diminishing,
+  title     = {Exploring diminishing returns for multimodal dynamic event expression in mixed reality},
+  author    = {Jiao, Aochen and Li, Yuxuan and Zhang, Youpeng and Wang, Hsin-Yi and Wang, Jiaxuan and Xu, Weitao and Velloso, Eduardo and Janaka, Nuwan and Zhao, Shengdong},
+  journal   = {International Journal of Human-Computer Studies},
+  volume    = {219},
+  pages     = {103967},
+  year      = {2027},
+  publisher = {Elsevier},
+  doi       = {10.1016/j.ijhcs.2026.103967}
+}
 }</pre>
     <a class="button" onclick="copyBibtex('bibtex-entry-medusa3d')">Copy</a>
   </div>
