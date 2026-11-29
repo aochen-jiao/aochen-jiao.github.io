@@ -32,7 +32,7 @@ News
   </li>
   <li>
     <span class="inline-code-news">[Jan. 2026]</span> 
-    <span style="font-size: 0.98rem;">Started my PhD study at USYD</span>
+    <span style="font-size: 0.98rem;">Started my PhD study at USYD.</span>
   </li>
   <li>
     <span class="inline-code-news">[Oct. 2024]</span> 
