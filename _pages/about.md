@@ -31,10 +31,6 @@ News
     <span style="font-size: 0.98rem;">Win the <a href="../files/Medusa3D_Award.pdf"><i>Honorable Mention Award</i></a> at MobileHCI '24 in Melbourne!</span>
   </li>
   <li>
-    <span class="inline-code-news">[Jul. 2024]</span> 
-    <span style="font-size: 0.98rem;">Join the <a href="https://synteraction.org/news/conclusion-2024-chiang-mai-research-camp-.html"><i>HCI Research Summer Camp</i></a>. Thrilled to meet many new interesting friends!</span>
-  </li>
-  <li>
     <span class="inline-code-news">[Jun. 2024]</span> 
     <span style="font-size: 0.98rem;">My first paper <a href="https://dl.acm.org/doi/10.1145/3676515"><i>Medusa3D</i></a> is accepted to MobileHCI '24. See you in Melbourne!</span>
   </li>
@@ -50,7 +46,7 @@ Publications
 
 <body>
   <div class="container">
-    <img src="../files/IJHCS_teaser.PNG" alt="teaser" class="image">
+    <img src="../files/IJHCS.jpeg" alt="teaser" class="image">
     <div class="content">
       <p class="info">
         <span style="color: #000000; font-size: 0.983rem; font-weight: 500;">Exploring Diminishing Returns for Multimodal Dynamic Event Expression in Mixed Reality</span><br>
