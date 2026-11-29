@@ -27,6 +27,10 @@ News
 ------
 <ul>
   <li>
+    <span class="inline-code-news">[Nov. 2026]</span> 
+    <span style="font-size: 0.98rem;">One paper accepted to <a href="https://doi.org/10.1016/j.ijhcs.2026.103967"><i>IJHCS</i></a>, a project of great significance to my understanding of HCI research.</span>
+  </li>
+  <li>
     <span class="inline-code-news">[Jan. 2026]</span> 
     <span style="font-size: 0.98rem;">Started my PhD study at USYD</span>
   </li>
