@@ -36,7 +36,7 @@ News
   </li>
   <li>
     <span class="inline-code-news">[Jun. 2024]</span> 
-    <span style="font-size: 0.98rem;">My first paper <a href="https://doi.org/10.1145/3676515"><i>Medusa3D</i></a> is accepted to MobileHCI '24. See you in Melbourne!</span>
+    <span style="font-size: 0.98rem;">My first paper <a href="https://doi.org/10.1145/3676515"><i>Medusa3D</i></a> is accepted to MobileHCI '24.</span>
   </li>
 </ul>
 
