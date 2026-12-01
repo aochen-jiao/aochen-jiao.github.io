@@ -59,13 +59,13 @@ Publications
       <p class="info">
         <span style="color: #000000; font-size: 0.983rem; font-weight: 500;">Exploring Diminishing Returns for Multimodal Dynamic Event Expression in Mixed Reality</span><br>
         <span style="font-size: 0.983rem;"><span style="text-decoration: underline; color: #000000;">Aochen Jiao</span>, Yuxuan Li, Youpeng Zhang, Hsin-Yi Wang, Jiaxuan Wang, Weitao Xu, Eduardo Velloso, Nuwan Janaka, and Shengdong Zhao <span class="nowrap" style="font-size: 0.9rem"></span></span><br>
-        <span style="font-size: 0.98rem;"><i>International Journal of Human-Computer Studies</i></span> <span class="nowrap" style="font-size: 0.9rem;">[<a style="text-decoration: none; font-weight: 500;" href="https://doi.org/10.1016/j.ijhcs.2026.103967">PDF</a>] [<a style="text-decoration: none; cursor: pointer; font-weight: 500;" onclick="showBibtex('bibtex-container-medusa3d')">Cite</a>]</span>
+        <span style="font-size: 0.98rem;"><i>International Journal of Human-Computer Studies</i></span> <span class="nowrap" style="font-size: 0.9rem;">[<a style="text-decoration: none; font-weight: 500;" href="https://doi.org/10.1016/j.ijhcs.2026.103967">PDF</a>] [<a style="text-decoration: none; cursor: pointer; font-weight: 500;" onclick="showBibtex('bibtex-container-diminishing')">Cite</a>]</span>
       </p>
     </div>
   </div>
   
-  <div id="bibtex-container-medusa3d" style="display:none; margin-top: 0;">
-    <pre id="bibtex-entry-medusa3d" class="inline-code" style="overflow-x: auto;">
+  <div id="bibtex-container-diminishing" style="display:none; margin-top: 0;">
+    <pre id="bibtex-entry-diminishing" class="inline-code" style="overflow-x: auto;">
 @article{jiao2027diminishing,
   title     = {Exploring diminishing returns for multimodal dynamic event expression in mixed reality},
   author    = {Jiao, Aochen and Li, Yuxuan and Zhang, Youpeng and Wang, Hsin-Yi and Wang, Jiaxuan and Xu, Weitao and Velloso, Eduardo and Janaka, Nuwan and Zhao, Shengdong},
@@ -76,7 +76,7 @@ Publications
   publisher = {Elsevier},
   doi       = {10.1016/j.ijhcs.2026.103967}
 }</pre>
-    <a class="button" onclick="copyBibtex('bibtex-entry-medusa3d')">Copy</a>
+    <a class="button" onclick="copyBibtex('bibtex-entry-diminishing')">Copy</a>
   </div>
   
   <div class="container">
