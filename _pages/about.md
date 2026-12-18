@@ -28,7 +28,7 @@ News
 <ul>
   <li>
     <span class="inline-code-news">[Dec. 2026]</span> 
-    <span style="font-size: 0.98rem;">One paper <i>Sequor</i> accepted to CHI '27, my first CHI paper!</span>
+    <span style="font-size: 0.98rem;">One paper <a href="https://youtu.be/sr_H3dX_sMo"><i>Sequor</i></a> accepted to CHI '27, my first CHI paper!</span>
   </li>
   <li>
     <span class="inline-code-news">[Nov. 2026]</span> 
