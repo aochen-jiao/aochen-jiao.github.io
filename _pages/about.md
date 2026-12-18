@@ -57,6 +57,18 @@ Publications
 </head>
 
 <body>
+   <div class="container">
+    <img src="../files/IJHCS.jpeg" alt="teaser" class="image">
+    <div class="content">
+      <p class="info">
+        <span style="color: #000000; font-size: 0.983rem; font-weight: 500;">Sequor: On-the-Fly Avatar Movement Adaptation Across Heterogeneous MR Spaces</span><br>
+        <span style="font-size: 0.983rem;"><span style="text-decoration: underline; color: #000000;">Aochen Jiao</span>, Diyu Zhou, Nima Sabzeh, Yuxuan Li, Brandon Syiem, and Eduardo Velloso<span class="nowrap" style="font-size: 0.9rem"></span></span><br>
+        <span style="font-size: 0.98rem;"><i>ACM CHI 2027</i></span> <span class="nowrap" style="font-size: 0.9rem;">[To Appear]
+          <!-- <a style="text-decoration: none; font-weight: 500;" href="https://doi.org/10.1016/j.ijhcs.2026.103967">PDF</a>] [<a style="text-decoration: none; cursor: pointer; font-weight: 500;" onclick="showBibtex('bibtex-container-diminishing')">Cite</a>]</span> -->
+      </p>
+    </div>
+  </div>
+  
   <div class="container">
     <img src="../files/IJHCS.jpeg" alt="teaser" class="image">
     <div class="content">
