@@ -58,7 +58,7 @@ Publications
 
 <body>
    <div class="container">
-    <img src="../files/IJHCS.jpeg" alt="teaser" class="image">
+    <img src="../files/Sequor.png" alt="teaser" class="image">
     <div class="content">
       <p class="info">
         <span style="color: #000000; font-size: 0.983rem; font-weight: 500;">Sequor: On-the-Fly Avatar Movement Adaptation Across Heterogeneous MR Spaces</span><br>
