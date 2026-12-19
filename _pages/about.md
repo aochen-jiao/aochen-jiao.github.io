@@ -63,10 +63,24 @@ Publications
       <p class="info">
         <span style="color: #000000; font-size: 0.983rem; font-weight: 500;">Sequor: On-the-Fly Avatar Movement Adaptation Across Heterogeneous MR Spaces</span><br>
         <span style="font-size: 0.983rem;"><span style="text-decoration: underline; color: #000000;">Aochen Jiao</span>, Diyu Zhou, Nima Sabzeh, Yuxuan Li, Brandon Syiem, and Eduardo Velloso<span class="nowrap" style="font-size: 0.9rem"></span></span><br>
-        <span style="font-size: 0.98rem;"><i>ACM CHI 2027</i></span> <span class="nowrap" style="font-size: 0.9rem;">[<a style="text-decoration: none; font-weight: 500;" href="https://youtu.be/sr_H3dX_sMo">Video</a>][To Appear]</span>
+        <span style="font-size: 0.98rem;"><i>ACM CHI 2027</i></span> <span class="nowrap" style="font-size: 0.9rem;">[<a style="text-decoration: none; font-weight: 500;" href="https://youtu.be/sr_H3dX_sMo">Video</a>][<a style="text-decoration: none; cursor: pointer; font-weight: 500;" onclick="showBibtex('bibtex-container-sequor')">Cite</a>][To Appear]</span>
           <!-- <a style="text-decoration: none; font-weight: 500;" href="https://doi.org/10.1016/j.ijhcs.2026.103967">PDF</a>] [<a style="text-decoration: none; cursor: pointer; font-weight: 500;" onclick="showBibtex('bibtex-container-diminishing')">Cite</a>] -->
       </p>
     </div>
+  </div>
+
+   <div id="bibtex-container-sequor" style="display:none; margin-top: 0;">
+    <pre id="bibtex-entry-diminishing" class="inline-code" style="overflow-x: auto;">
+@inproceedings{jiao2027sequor,
+  title     = {Sequor: On-the-Fly Avatar Movement Adaptation Across Heterogeneous MR Spaces},
+  author    = {Jiao, Aochen and Zhou, Diyu and Sabzeh, Nima and Li, Yuxuan and Syiem, Brandon Victor and Velloso, Eduardo},
+  booktitle = {Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems},
+  pages     = {1--27},
+  year      = {2027},
+  publisher = {ACM New York, NY, USA},
+  doi       = {10.1145/3856830.3875883}
+}</pre>
+    <a class="button" onclick="copyBibtex('bibtex-entry-diminishing')">Copy</a>
   </div>
   
   <div class="container">
