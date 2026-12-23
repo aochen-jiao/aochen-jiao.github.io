@@ -87,7 +87,7 @@ Publications
     <img src="../files/IJHCS.jpeg" alt="teaser" class="image">
     <div class="content">
       <p class="info">
-        <span style="color: #000000; font-size: 0.983rem; font-weight: 500;"><a href="https://doi.org/10.1016/j.ijhcs.2026.103967">Exploring Diminishing Returns for Multimodal Dynamic Event Expression in Mixed Reality</a></span><br>
+        <span style="color: #000000; text-decoration: none; font-size: 0.983rem; font-weight: 500;"><a href="https://doi.org/10.1016/j.ijhcs.2026.103967">Exploring Diminishing Returns for Multimodal Dynamic Event Expression in Mixed Reality</a></span><br>
         <span style="font-size: 0.983rem;"><span style="text-decoration: underline; color: #000000;">Aochen Jiao</span>, Yuxuan Li, Youpeng Zhang, Hsin-Yi Wang, Jiaxuan Wang, Weitao Xu, Eduardo Velloso, Nuwan Janaka, and Shengdong Zhao <span class="nowrap" style="font-size: 0.9rem"></span></span><br>
         <span style="font-size: 0.98rem;"><i>International Journal of Human-Computer Studies</i></span> <span class="nowrap" style="font-size: 0.9rem;">[<a style="text-decoration: none; font-weight: 500;" href="../files/IJHCS.pdf">PDF</a>] [<a style="text-decoration: none; cursor: pointer; font-weight: 500;" onclick="showBibtex('bibtex-container-diminishing')">Cite</a>]</span>
       </p>
