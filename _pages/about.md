@@ -87,7 +87,7 @@ Publications
     <img src="../files/IJHCS.jpeg" alt="teaser" class="image">
     <div class="content">
       <p class="info">
-        <span style="font-size: 0.983rem; font-weight: 500;"><a href="https://doi.org/10.1016/j.ijhcs.2026.103967" style="color: #000000; text-decoration: none;">Exploring Diminishing Returns for Multimodal Dynamic Event Expression in Mixed Reality</a></span><br>
+        <span style="font-size: 0.983rem; font-weight: 500;"><a href="https://doi.org/10.1016/j.ijhcs.2026.103967" class="publication-title">Exploring Diminishing Returns for Multimodal Dynamic Event Expression in Mixed Reality</a></span><br>
         <span style="font-size: 0.983rem;"><span style="text-decoration: underline; color: #000000;">Aochen Jiao</span>, Yuxuan Li, Youpeng Zhang, Hsin-Yi Wang, Jiaxuan Wang, Weitao Xu, Eduardo Velloso, Nuwan Janaka, and Shengdong Zhao <span class="nowrap" style="font-size: 0.9rem"></span></span><br>
         <span style="font-size: 0.98rem;"><i>International Journal of Human-Computer Studies</i></span> <span class="nowrap" style="font-size: 0.9rem;">[<a style="text-decoration: none; font-weight: 500;" href="../files/IJHCS.pdf">PDF</a>] [<a style="text-decoration: none; cursor: pointer; font-weight: 500;" onclick="showBibtex('bibtex-container-diminishing')">Cite</a>]</span>
       </p>
@@ -113,11 +113,11 @@ Publications
     <img src="../files/Medusa3D_teaser.PNG" alt="teaser" class="image">
     <div class="content">
       <p class="info">
-        <span style="color: #000000; font-size: 0.983rem; font-weight: 500;">Medusa3D: The Watchful Eye Freezing Illegitimate Users in Virtual Reality Interactions</span><br>
+        <span style="font-size: 0.983rem; font-weight: 500;"><a href="https://doi.org/10.1145/3676515" class="publication-title">Medusa3D: The Watchful Eye Freezing Illegitimate Users in Virtual Reality Interactions</a></span><br>
         <img src="../images/icon_honorable_mention.jpg" alt="award icon" style="width: 1.2rem; vertical-align:middle; margin-left:0;">
         <span><a style="text-decoration: none;color: #FF0000; font-size: 0.983rem;" href="../files/Medusa3D_Award.pdf"><i>Honorable Mention Award</i></a></span><br>
         <span style="font-size: 0.983rem;"><span style="text-decoration: underline; color: #000000;">Aochen Jiao</span>*, Di Duan*, and Weitao Xu <span class="nowrap" style="font-size: 0.9rem">(* <i>Equal contribution</i>)</span></span><br>
-        <span style="font-size: 0.98rem;"><i>ACM MobileHCI 2024</i></span> <span class="nowrap" style="font-size: 0.9rem;">[<a style="text-decoration: none; font-weight: 500;" href="https://doi.org/10.1145/3676515">PDF</a>] [<a style="text-decoration: none; font-weight: 500;" href="../files/Medusa3D_Slides.pdf">Slides</a>] [<a style="text-decoration: none; cursor: pointer; font-weight: 500;" onclick="showBibtex('bibtex-container-medusa3d')">Cite</a>]</span>
+        <span style="font-size: 0.98rem;"><i>ACM MobileHCI 2024</i></span> <span class="nowrap" style="font-size: 0.9rem;">[<a style="text-decoration: none; font-weight: 500;" href="../files/Medusa3D.pdf">PDF</a>] [<a style="text-decoration: none; font-weight: 500;" href="../files/Medusa3D_Slides.pdf">Slides</a>] [<a style="text-decoration: none; cursor: pointer; font-weight: 500;" onclick="showBibtex('bibtex-container-medusa3d')">Cite</a>]</span>
       </p>
     </div>
   </div>
@@ -212,6 +212,15 @@ Blog
     .info {
       font-size: rem;
       margin: 0;
+    }
+
+    .info a.publication-title {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    .info a.publication-title:hover {
+      color: #52adc8;
     }
 
     .nowrap {
